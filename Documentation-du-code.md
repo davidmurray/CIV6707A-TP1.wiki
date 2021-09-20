@@ -16,7 +16,7 @@ const myBus = new Bus({
   accessCount: 2
 });
 
-// Créer un agence fictive
+// Créer une agence fictive
 const stm = new Agency({
   name: "Société de Transport de Montréal",
   shortName: "stm",
@@ -42,5 +42,45 @@ La sortie du programme sera ainsi:
     accessCount: 2
   }
 ]
+```
 
+# Utilisation du module `database`
+On peut ensuite enregistrer l'agence dans un fichier JSON en utilisant le module `database`:
+
+```node
+import { writeAgencyToDatabase } from '../database.js';
+
+// Enregistrer l'agence dans un fichier JSON. Ce fichier sera enregistré au chemin suivant: data/stm.json.
+// Le "shortName" (nom court) de l'agence est utilisé pour le nom du fichier.
+writeAgencyToDatabase(stm);
+```
+
+On peut ensuite lire l'agence à partir du fichier JSON
+
+```node
+import { loadAgencyFromDatabase } from '../database.js';
+
+const stm2 = loadAgencyFromDatabase(fakeAgencyShortName);
+
+console.log(stm2);
+```
+
+La sortie du programme sera ainsi:
+```node
+Agency {
+  name: 'Société de Transport de Montréal',
+  shortName: 'stm',
+  busInventory: [
+    Bus {
+      id: 432,
+      license: 20219,
+      make: 'NovaBus',
+      model: 'LFSe',
+      seatCount: 46,
+      standingCapacity: 30,
+      doorCount: 2,
+      accessCount: 2
+    }
+  ]
+}
 ```
