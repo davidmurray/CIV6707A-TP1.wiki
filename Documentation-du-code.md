@@ -2,7 +2,7 @@
 Les classes `Bus` et `Agency` peuvent être utilisées pour représenter respectivement un bus et une agence de transport.
 
 ```node
-import { Bus, Agency } from '../model.js';
+import { Bus, Agency } from './model.js';
 
 // Créer un bus fictif
 const myBus = new Bus({
