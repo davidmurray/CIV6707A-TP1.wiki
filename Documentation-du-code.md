@@ -48,7 +48,7 @@ La sortie du programme sera ainsi:
 On peut ensuite enregistrer l'agence dans un fichier JSON en utilisant le module `database`:
 
 ```node
-import { writeAgencyToDatabase } from '../database.js';
+import { writeAgencyToDatabase } from './database.js';
 
 // Enregistrer l'agence dans un fichier JSON. Ce fichier sera enregistré au chemin suivant: data/stm.json.
 // Le "shortName" (nom court) de l'agence est utilisé pour le nom du fichier.
@@ -58,7 +58,7 @@ writeAgencyToDatabase(stm);
 On peut ensuite lire l'agence à partir du fichier JSON
 
 ```node
-import { loadAgencyFromDatabase } from '../database.js';
+import { loadAgencyFromDatabase } from './database.js';
 
 const stm2 = loadAgencyFromDatabase('stm');
 
