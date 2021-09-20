@@ -60,7 +60,7 @@ On peut ensuite lire l'agence à partir du fichier JSON
 ```node
 import { loadAgencyFromDatabase } from '../database.js';
 
-const stm2 = loadAgencyFromDatabase(fakeAgencyShortName);
+const stm2 = loadAgencyFromDatabase('stm');
 
 console.log(stm2);
 ```
