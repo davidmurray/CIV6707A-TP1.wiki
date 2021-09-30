@@ -4,6 +4,7 @@ Pour commencer, inscrire «node main.js»
 Les options présentées sont les suivantes : 
  - Créer une nouvelle agence
  - Choisir une agence existante
+
 Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviger entre les choix à l'aide des flèches du clavier et confirmer à l'aide de la touche «retour». À tout moment, l'usager peut utiliser les touches Ctrl+c pour quitter.
 
 1.1) Si l'option «créer un nouvelle agence» est sélectionnée, l'usagers peut ajouter le nom complet et l'abbréviation du nom de l'agence. par la suite les options de gestion de flotte suivantes seront proposées:
@@ -11,6 +12,7 @@ Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviger entre les cho
 - Supprimer un autobus
 - Modifier un autobus
 - Faire un recherche
+
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
  
 1.2) Si l'option « choisir une agence existante» est sélectionnée, l'usagers peut sélection l'agence souhaite parmis la liste des agences présentée par abrréviation. Lorsqu'une agence est choisie, les options de gestion de flotte suivantes seront proposées:
@@ -18,9 +20,31 @@ Pour plus d'information concernant les options de gestion de flotte se retrouve 
 - Supprimer un autobus
 - Modifier un autobus
 - Faire un recherche
+
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
 
 **2) OPTION DE GESTION DE FLOTTE**
 
+Les options de gestions de flotte suivantes sont proposées suite à la création d'une agence ou suite à la sélection d'une agence existante.
+2.1) Ajouter un autobus
+2.2) Supprimer un autobus
+2.3) Modifier un autobus
+2.4) Faire une recherche
 
+Voici une description de chacune de ces options:
 
+2.1) Lorsque l'option «Ajouter un autobus» est sélectionnée, les questions suivantes seront posées. Les types de réponses sont aussi fournises ci-dessous.
+- Quel est le numéro l\'identifiant de l\'autobus (sans espaces ni charactères spéciaux)? : _Nombre_
+- Quel est le numéro de plaque d\'immatriculation de l\'autobus (sans espaces ni charactères spéciaux)? : _La lettre «A» suivi de chiffres_
+- Quel est le fabriquant de l\'autobus? : _Lettres_
+- Quel est le modèle de l\'autobus? : _Mélange de lettres et de chiffres_
+- Combien y a-t-il de places assises? : _Nombre_
+- Combien y a-t-il de places debout? : _Nombre_
+- Combien y a-t-il de portes? : _Nombre_
+- Combien y a-t-il d\'accès? : _Nombre_
+
+À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les information de l'autobus peuvent être consulté ou modifié et l'autobus peut être supprimé à partir du menu des options de gestion de flotte.
+
+2.2) **TODO**
+
+2.3) 
