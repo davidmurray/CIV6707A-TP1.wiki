@@ -47,4 +47,13 @@ Voici une description de chacune de ces options:
 
 2.2) **TODO**
 
-2.3) 
+2.3) Lorsque l'option «Modifier un autobus» est sélectionnée, les autobus de la flotte sont présentées et l'usagers sélectionne l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les valeurs existantes entre parenthèse. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Si un attribut n'a pas besoin d'être changé, l'usgaer peut passer à l'attribut suivant à l'aide de la touche enter.
+- Numéro d'identifiant
+- Numéro d'immatriculation
+- Fabriquant
+- Modèle
+- Nombre de places assises
+- Nombre de places debout
+- Nombre de portes
+
+
