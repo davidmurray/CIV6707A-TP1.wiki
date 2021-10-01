@@ -57,3 +57,5 @@ Voici une description de chacune de ces options:
 - Nombre de portes
 
 Le message « La modification a été enregistrée» s'affichera et l'usager retourne au menu principale (section 1).
+
+2.4) Si l'usager souhaite recherche un autobus pour consulter les informations associées, l'option «Faire une recherche» est disponible. L'usager peut alors faire une recherche par «numéro d'identifiant» ou par «numéro de plaque d'immatriculation». Le format du numéro d'identifiant ou du numéro de plaque d'immatriculation doit correspondre à celle requise à la section 2.1. L'application retournera les informations sous forme de liste.
