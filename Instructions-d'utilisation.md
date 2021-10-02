@@ -4,14 +4,18 @@ Pour commencer, inscrire «node main.js»
 Les options présentées sont les suivantes : 
  - Créer une nouvelle agence
  - Choisir une agence existante
+ - Quitter l'application
 
-Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviger entre les choix à l'aide des flèches du clavier et confirmer à l'aide de la touche «retour». À tout moment, l'usager peut utiliser les touches Ctrl+c pour quitter.
 
-1.1) Si l'option «créer un nouvelle agence» est sélectionnée, l'usagers peut ajouter le nom complet et l'abbréviation du nom de l'agence. par la suite les options de gestion de flotte suivantes seront proposées:
+Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviger entre les choix à l'aide des flèches du clavier et confirmer à l'aide de la touche «retour». À tout moment, l'usager peut utiliser les touches Ctrl+c pour quitter si l'option «Quitter l'application» n'est pas disponible. 
+
+1.1) Si l'option «créer un nouvelle agence» est sélectionnée, l'usagers peut ajouter le nom complet et l'abbréviation du nom de l'agence. Il n'est pas possible de créer deux agences avec la même abbréviation. Par la suite les options de gestion de flotte suivantes seront proposées:
 - Ajouter un autobus
 - Supprimer un autobus
 - Modifier un autobus
 - Faire un recherche
+- Visualiser la flotte **(TODO)**
+- Quitter l'application
 
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
  
@@ -20,8 +24,12 @@ Pour plus d'information concernant les options de gestion de flotte se retrouve 
 - Supprimer un autobus
 - Modifier un autobus
 - Faire un recherche
+- Visualiser la flotte **(TODO)**
 
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
+
+1.3) L'option « Quitter l'application » peut aussi être sélectionnée pour quitter l'interface de gestion de la base de donnée. 
+
 
 **2) OPTION DE GESTION DE FLOTTE**
 
@@ -30,6 +38,7 @@ Les options de gestions de flotte suivantes sont proposées suite à la créatio
 2.2) Supprimer un autobus
 2.3) Modifier un autobus
 2.4) Faire une recherche
+2.5) Visualiser la flotte **(TODO)**
 
 Voici une description de chacune de ces options:
 
@@ -43,7 +52,7 @@ Voici une description de chacune de ces options:
 - Combien y a-t-il de portes? : _Nombre_
 - Combien y a-t-il d\'accès? : _Nombre_
 
-À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les information de l'autobus peuvent être consulté ou modifié et l'autobus peut être supprimé à partir du menu des options de gestion de flotte.
+À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées **et l'autobus peut être supprimé à partir du menu des options de gestion de flotte**(à valider).
 
 2.2) **TODO**
 
