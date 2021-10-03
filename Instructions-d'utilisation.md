@@ -75,7 +75,7 @@ Voici une description de chacune de ces options:
 ```
 Attention, aucune validation du choix n'est effectuée.
 
-2.3) Lorsque l'option «Modifier un autobus» est sélectionnée, les autobus de la flotte sont présentées et l'usagers sélectionne l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les attributs et les valeurs existantes entre parenthèses. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Une fois l'attribut à modifier sélectionnée, la question «Quelle est la nouvelle valeur?» est posée.
+2.3) Lorsque l'option `Modifier un autobus` est sélectionnée, les autobus de la flotte sont présentées et l'usager peut sélectionner l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les attributs et les valeurs existantes entre parenthèses. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Une fois l'attribut à modifier sélectionnée, la question `Quelle est la nouvelle valeur?` est posée.
 - Numéro d'identifiant
 - Numéro d'immatriculation
 - Fabriquant
@@ -85,5 +85,65 @@ Attention, aucune validation du choix n'est effectuée.
 - Nombre de portes
 
 Le message « La modification a été enregistrée» s'affichera et l'usager retourne au menu principale (section 1).
+Voici un exemple d'utilisation:
 
-2.4) Si l'usager souhaite recherche un autobus pour consulter les informations associées, l'option «Faire une recherche» est disponible. L'usager peut alors faire une recherche par «numéro d'identifiant» ou par «numéro de plaque d'immatriculation». Le format du numéro d'identifiant ou du numéro de plaque d'immatriculation doit correspondre à celle requise à la section 2.1. L'application retournera les informations sous forme de liste ainsi que les options du menu principal (section 1).
+```
+? Veuillez choisir l'autobus à modifier: Bus #433: 20219, NovaBus LFSe+
+? Quel attribut voulez-vous modifier? 
+❯ Numéro d'identification (433) 
+  Numéro d'immatriculation (20219) 
+  Fabriquant (NovaBus) 
+  Modèle (LFSe+) 
+  Nombre de places assises (46) 
+  Nombre de places debout (30) 
+  Nombre de portes (2) 
+(Move up and down to reveal more choices)
+
+? Quel attribut voulez-vous modifier? Modèle (LFSe+)
+? Quelle est la nouvelle valeur? LFS CNG
+La modification a été enregistrée.
+```
+
+2.4) Si l'usager souhaite rechercher un autobus pour consulter les informations associées, l'option `Effectuer une recherche` est disponible. L'usager peut alors faire une recherche par numéro d'identifiant ou par numéro de plaque d'immatriculation. Le format du numéro d'identifiant ou du numéro de plaque d'immatriculation doit correspondre à celle requise à la section 2.1. L'application retournera, sous forme de liste, les informations des bus qui répondent aux critères.
+
+2.5) Le programme peut également afficher tous les bus de l'agence à l'écran avec l'option `Montrer l'inventaire d'autobus`. Après avoir sélectionné ce menu, les différents bus de l'agence seront affichés à l'écran. Ensuite, des options permettant à l'usager de choisir l'attribut de tri et l'ordre de tri seront présentées. Voici un exemple d'utilisation:
+
+```
+? Que voulez-vous faire? (utilisez les flèches et la touche « retour » pour sélectionner): Montrer l'inventaire d'autobus
+Bus #102
+Numéro d'immatriculation #B4020
+New Flyer
+Modèle Xcelsior AV
+25 places assises
+23 places debout
+2 portes
+4 voies d'accès
+
+Bus #2910
+Numéro d'immatriculation #B29101
+GM
+Modèle Classic
+23 places assises
+20 places debout
+2 portes
+3 voies d'accès
+
+Bus #433
+Numéro d'immatriculation #20219
+NovaBus
+Modèle LFS CNG
+46 places assises
+30 places debout
+2 portes
+2 voies d'accès
+
+? Que voulez-vous faire? (Use arrow keys)
+❯ Trier par numéro d'identification 
+  Trier par numéro d'immatriculation 
+  Trier par fabriquant 
+  Trier par modèle 
+  Trier par nombre de places assises 
+  Trier par nombre de places debout 
+  Trier par nombre de portes 
+(Move up and down to reveal more choices)
+```
