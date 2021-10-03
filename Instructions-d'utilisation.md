@@ -8,14 +8,14 @@ Les options présentées sont les suivantes :
 
 L'application supporte plusieurs agences.
 
-Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviguer entre les choix à l'aide des flèches du clavier et confirmer à l'aide de la touche `retour`. À tout moment, l'usager peut utiliser les touches `Ctrl+C` pour quitter si l'option « Quitter l'application » n'est pas disponible dans le menu actuel.
+Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviguer entre les choix à l'aide des flèches du clavier et confirmer à l'aide de la touche `retour`. À tout moment, l'usager peut utiliser les touches `Ctrl+c` pour quitter si l'option « Quitter l'application » n'est pas disponible dans le menu actuel.
 
 1.1) Si l'option «créer un nouvelle agence» est sélectionnée, l'usagers peut ajouter le nom complet et l'abbreviation du nom de l'agence. Il n'est pas possible de créer deux agences avec la même abbreviation. Par la suite les options de gestion de flotte suivantes seront proposées:
 - Ajouter un autobus
 - Supprimer un autobus
 - Modifier un autobus
-- Faire un recherche
 - Montrer l'inventaire d'autobus
+- Effectuer une recherche
 - Quitter l'application
 
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
