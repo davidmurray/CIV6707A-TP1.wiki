@@ -20,21 +20,14 @@ Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviguer entre les ch
 
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
  
-1.2) Si l'option « choisir une agence existante» est sélectionnée, l'usagers peut sélection l'agence souhaite parmi la liste des agences présentée par abbreviation. 
-
-```
-? Veuillez choisir une agence (utilisez les flèches et la touche « retour » pour sélectionner): (Use arrow keys)
-❯ Réseau de transport de Longueuil (rtl) 
-  Société de Transport de Montréal (stm) 
-  Société de Transport de l'Outaouais (sto)
-```
+1.2) Si l'option « choisir une agence existante» est sélectionnée, l'usagers peut sélection l'agence souhaite parmi la liste des agences dans la base de donnée.
 
 Lorsqu'une agence est choisie, les options de gestion de flotte suivantes seront proposées:
 - Ajouter un autobus
 - Supprimer un autobus
 - Modifier un autobus
-- Faire un recherche
 - Montrer l'inventaire d'autobus
+- Effectuer une recherche
 - Quitter l'application
 
 Plus d'information concernant les options de gestion de flotte se retrouvent à la section 2.
@@ -47,24 +40,23 @@ Les options de gestions de flotte suivantes sont proposées suite à la créatio
 2.1) Ajouter un autobus
 2.2) Supprimer un autobus
 2.3) Modifier un autobus
-2.4) Faire une recherche
-2.5) Montrer l'inventaire d'autobus
+2.4) Montrer l'inventaire d'autobus
+2.5) Faire une recherche
 2.6) Quitter l'application
-
 
 Voici une description de chacune de ces options:
 
-2.1) Lorsque l'option `Ajouter un autobus` est sélectionnée, les questions suivantes seront posées. Les types de réponses sont aussi montrées ci-dessous.
+2.1) Lorsque l'option `Ajouter un autobus` est sélectionnée, les questions suivantes seront posées. Les _types de réponses_ sont aussi montrées ci-dessous.
 - Quel est le numéro l\'identifiant de l\'autobus (sans espaces ni charactères spéciaux)? : _Nombre_
 - Quel est le numéro de plaque d\'immatriculation de l\'autobus (sans espaces ni charactères spéciaux)? : _La lettre «A» suivi de chiffres_
-- Quel est le fabriquant de l\'autobus? : _Lettres_
-- Quel est le modèle de l\'autobus? : _Mélange de lettres et de chiffres_
+- Quel est le fabriquant de l\'autobus? : _Au moins une lettre_
+- Quel est le modèle de l\'autobus? : _Lettres et/ou de chiffres_
 - Combien y a-t-il de places assises? : _Nombre_
-- Combien y a-t-il de places debout? : _Nombre_
+- Combien y a-t-il de places debout? : _Nombre_ (À noter que le nombre total de place assises et debout ne dépasse pas 210.)
 - Combien y a-t-il de portes? : _Nombre_
-- Combien y a-t-il d\'accès? : _Nombre_
+- Combien y a-t-il d\'accès? : _Nombre_ (À noter que le nombre d'accès ne dépasse pas le nombre de portes)
 
-À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées et l'autobus peut être supprimé à partir du menu des options de gestion de flotte.
+À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées et l'autobus peut être supprimé à partir du menu des options de gestion de flotte. SI les attributs de l'autobus ne respectent pas le format et les critères attendus, le message d'erreur «Le format des données ne respecte pas les consignes, veuillez entrez les informations à nouveau.» sera affiché. 
 
 2.2) L'option `Supprimer un autobus` permet de retirer un autobus de la base données. Les options présentées seront selon le format suivant:
 ```
