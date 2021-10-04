@@ -10,7 +10,7 @@ L'application supporte plusieurs agences.
 
 Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviguer entre les choix à l'aide des flèches du clavier et confirmer à l'aide de la touche `retour`. À tout moment, l'usager peut utiliser les touches `Ctrl+c` pour quitter si l'option « Quitter l'application » n'est pas disponible dans le menu actuel.
 
-1.1) Si l'option «créer un nouvelle agence» est sélectionnée, l'usagers peut ajouter le nom complet et l'abbreviation du nom de l'agence. Il n'est pas possible de créer deux agences avec la même abbreviation. Par la suite les options de gestion de flotte suivantes seront proposées:
+1.1) Si l'option «créer une nouvelle agence» est sélectionnée, l'usager peut ajouter le nom complet et l'abréviation du nom de l'agence. Il n'est pas possible de créer deux agences avec la même abréviation. Par la suite les options de gestion de flotte suivantes seront proposées:
 - Ajouter un autobus
 - Supprimer un autobus
 - Modifier un autobus
@@ -20,7 +20,7 @@ Lorsque plus d'un choix s'offre à l'usager, celui-ci peut naviguer entre les ch
 
 Pour plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
  
-1.2) Si l'option « choisir une agence existante» est sélectionnée, l'usagers peut sélection l'agence souhaite parmi la liste des agences dans la base de donnée.
+1.2) Si l'option « choisir une agence existante» est sélectionnée, l'usager peut sélection l'agence souhaite parmi la liste des agences dans la base de données.
 
 Lorsqu'une agence est choisie, les options de gestion de flotte suivantes seront proposées:
 - Ajouter un autobus
@@ -30,9 +30,9 @@ Lorsqu'une agence est choisie, les options de gestion de flotte suivantes seront
 - Effectuer une recherche
 - Quitter l'application
 
-Plus d'information concernant les options de gestion de flotte se retrouvent à la section 2.
+Plus d'information concernant les options de gestion de flotte se retrouve à la section 2.
 
-1.3) L'option « Quitter l'application » peut aussi être sélectionnée pour quitter l'interface de gestion de la base de donnée. 
+1.3) L'option « Quitter l'application » peut aussi être sélectionnée pour quitter l'interface de gestion de la base de données. 
 
 ## 2) Options de gestion de flotte
 
@@ -47,18 +47,18 @@ Les options de gestions de flotte suivantes sont proposées suite à la créatio
 Voici une description de chacune de ces options:
 
 2.1) Lorsque l'option `Ajouter un autobus` est sélectionnée, les questions suivantes seront posées. Les _types de réponses_ sont aussi montrées ci-dessous.
-- Quel est le numéro l\'identifiant de l\'autobus (sans espaces ni charactères spéciaux)? : _Nombre_
-- Quel est le numéro de plaque d\'immatriculation de l\'autobus (sans espaces ni charactères spéciaux)? : _La lettre «A» suivi de chiffres_
+- Quel est le numéro l\'identifiant de l\'autobus (sans espaces ni caractères spéciaux)? : _Nombre_
+- Quel est le numéro de plaque d\'immatriculation de l\'autobus (sans espaces ni caractères spéciaux)? : _La lettre «A» suivi de chiffres_
 - Quel est le fabriquant de l\'autobus? : _Au moins une lettre_
 - Quel est le modèle de l\'autobus? : _Lettres et/ou de chiffres_
 - Combien y a-t-il de places assises? : _Nombre_
-- Combien y a-t-il de places debout? : _Nombre_ (À noter que le nombre total de place assises et debout ne dépasse pas 210.)
+- Combien y a-t-il de places debout? : _Nombre_ (À noter que le nombre total de places assises et debout ne dépasse pas 210.)
 - Combien y a-t-il de portes? : _Nombre_
 - Combien y a-t-il d\'accès? : _Nombre_ (À noter que le nombre d'accès ne dépasse pas le nombre de portes)
 
-À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées et l'autobus peut être supprimé à partir du menu des options de gestion de flotte. SI les attributs de l'autobus ne respectent pas le format et les critères attendus, le message d'erreur `Le format des données ne respecte pas les consignes, veuillez entrez les informations à nouveau`. sera affiché. 
+À la fin de la série de questions, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées et l'autobus peut être supprimé à partir du menu des options de gestion de flotte. SI les attributs de l'autobus ne respectent pas le format et les critères attendus, le message d'erreur `Le format des données ne respecte pas les consignes, veuillez entrez les informations à nouveau`. sera affiché. 
 
-2.2) L'option `Supprimer un autobus` permet de retirer un autobus de la base données. Lors que sélectionné, la liste d'autobus de l'agence sera affiché avec les attributs numéro de l'identifiant, plaque d'immatriculation, fabriquant et modèle). Par exemple : 
+2.2) L'option `Supprimer un autobus` permet de retirer un autobus de la base de données. Lors que sélectionné, la liste d'autobus de l'agence sera affichée avec les attributs numéro de l'identifiant, plaque d'immatriculation, fabriquant et modèle). Par exemple : 
 ```
 ? Veuillez choisir l'autobus à supprimer: 
 ❯ Bus #2910: B29101, GM Classic 
@@ -67,7 +67,7 @@ Voici une description de chacune de ces options:
 ```
 
 L'usager peut alors choisir l'autobus qu'il souhaite supprimer. Attention, aucune validation du choix n'est effectuée.
-2.3) Lorsque l'option `Modifier un autobus` est sélectionnée, les autobus de la flotte sont présentées et l'usager peut sélectionner l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les attributs et les valeurs existantes entre parenthèses. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Une fois l'attribut à modifier sélectionnée, la question `Quelle est la nouvelle valeur?` est posée.
+2.3) Lorsque l'option `Modifier un autobus` est sélectionnée, les autobus de la flotte sont présentés et l'usager peut sélectionner l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les attributs et les valeurs existantes entre parenthèses. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Une fois l'attribut à modifier sélectionné, la question `Quelle est la nouvelle valeur?` est posée.
 - Numéro d'identifiant
 - Numéro d'immatriculation
 - Fabriquant
