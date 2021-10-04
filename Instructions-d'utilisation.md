@@ -56,17 +56,17 @@ Voici une description de chacune de ces options:
 - Combien y a-t-il de portes? : _Nombre_
 - Combien y a-t-il d\'accès? : _Nombre_ (À noter que le nombre d'accès ne dépasse pas le nombre de portes)
 
-À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées et l'autobus peut être supprimé à partir du menu des options de gestion de flotte. SI les attributs de l'autobus ne respectent pas le format et les critères attendus, le message d'erreur «Le format des données ne respecte pas les consignes, veuillez entrez les informations à nouveau.» sera affiché. 
+À la fin de la série de question, l'autobus est ajouté avec les autres autobus de la même agence s'il y a lieu. Les informations de l'autobus peuvent être consultées ou modifiées et l'autobus peut être supprimé à partir du menu des options de gestion de flotte. SI les attributs de l'autobus ne respectent pas le format et les critères attendus, le message d'erreur `Le format des données ne respecte pas les consignes, veuillez entrez les informations à nouveau`. sera affiché. 
 
-2.2) L'option `Supprimer un autobus` permet de retirer un autobus de la base données. Les options présentées seront selon le format suivant:
+2.2) L'option `Supprimer un autobus` permet de retirer un autobus de la base données. Lors que sélectionné, la liste d'autobus de l'agence sera affiché avec les attributs numéro de l'identifiant, plaque d'immatriculation, fabriquant et modèle). Par exemple : 
 ```
 ? Veuillez choisir l'autobus à supprimer: 
 ❯ Bus #2910: B29101, GM Classic 
   Bus #433: 20219, NovaBus LFSe+ 
   Bus #102: B4020, New Flyer Xcelsior AV 
 ```
-Attention, aucune validation du choix n'est effectuée.
 
+L'usager peut alors choisir l'autobus qu'il souhaite supprimer. Attention, aucune validation du choix n'est effectuée.
 2.3) Lorsque l'option `Modifier un autobus` est sélectionnée, les autobus de la flotte sont présentées et l'usager peut sélectionner l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les attributs et les valeurs existantes entre parenthèses. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Une fois l'attribut à modifier sélectionnée, la question `Quelle est la nouvelle valeur?` est posée.
 - Numéro d'identifiant
 - Numéro d'immatriculation
@@ -76,7 +76,7 @@ Attention, aucune validation du choix n'est effectuée.
 - Nombre de places debout
 - Nombre de portes
 
-Le message « La modification a été enregistrée» s'affichera et l'usager retourne au menu principale (section 1).
+Le message `La modification a été enregistrée` s'affichera et l'application permet à l'usager de retourner au menu principal (section 1).
 Voici un exemple d'utilisation:
 
 ```
@@ -96,7 +96,7 @@ Voici un exemple d'utilisation:
 La modification a été enregistrée.
 ```
 
-2.4) Si l'usager souhaite rechercher un autobus pour consulter les informations associées, l'option `Effectuer une recherche` est disponible. L'usager peut alors faire une recherche par numéro d'identifiant ou par numéro de plaque d'immatriculation. Le format du numéro d'identifiant ou du numéro de plaque d'immatriculation doit correspondre à celle requise à la section 2.1. L'application retournera, sous forme de liste, les informations des bus qui répondent aux critères.
+2.4) Si l'usager souhaite rechercher un autobus pour consulter les informations associées, l'option `Effectuer une recherche` est disponible. L'usager peut alors faire une recherche par numéro d'identifiant ou par numéro de plaque d'immatriculation. Le format du numéro d'identifiant ou du numéro de plaque d'immatriculation doit correspondre à celle requise à la section 2.1. L'application retournera, sous forme de liste, les informations de l'autobus qui répond au critère de recherche.
 
 2.5) Le programme peut également afficher tous les bus de l'agence à l'écran avec l'option `Montrer l'inventaire d'autobus`. Après avoir sélectionné ce menu, les différents bus de l'agence seront affichés à l'écran. Ensuite, des options permettant à l'usager de choisir l'attribut de tri et l'ordre de tri seront présentées. Voici un exemple d'utilisation:
 
