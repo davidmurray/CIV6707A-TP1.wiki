@@ -67,6 +67,8 @@ Voici une description de chacune de ces options:
 ```
 
 L'usager peut alors choisir l'autobus qu'il souhaite supprimer. Attention, aucune validation du choix n'est effectuée.
+
+
 2.3) Lorsque l'option `Modifier un autobus` est sélectionnée, les autobus de la flotte sont présentés et l'usager peut sélectionner l'autobus à modifier. Les attributs de l'autobus seront alors présentés avec les attributs et les valeurs existantes entre parenthèses. Les types de réponses doivent correspondre à celle initialement requise (section 2.1). Une fois l'attribut à modifier sélectionné, la question `Quelle est la nouvelle valeur?` est posée.
 - Numéro d'identifiant
 - Numéro d'immatriculation
